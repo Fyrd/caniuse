@@ -126,7 +126,8 @@
       "154":"a #2",
       "155":"a #2",
       "156":"a #2",
-      "157":"a #2"
+      "157":"a #2",
+      "158":"a #2"
     },
     "firefox":{
       "2":"n",
@@ -704,7 +705,7 @@
       "26.3":"a #2",
       "26.4":"a #2",
       "26.5":"a #2",
-      "26.6":"a #2",
+      "26.6-26.7":"a #2",
       "27.0":"a #2",
       "27.1":"a #2",
       "27.2":"a #2"
@@ -799,8 +800,8 @@
     "4":"Partial support can be enabled on MS Edge with the Enable CSS Clip-Path Flag",
     "5":"While Edge doesn't seem to recognize any `<basic-shape>` function, it does allow you to use `polygon()` in HTML and SVG"
   },
-  "usage_perc_y":2.49,
-  "usage_perc_a":94.91,
+  "usage_perc_y":2.42,
+  "usage_perc_a":94.74,
   "ucprefix":false,
   "parent":"css-masks",
   "keywords":"clippath",

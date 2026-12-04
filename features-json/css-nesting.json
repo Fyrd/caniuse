@@ -122,7 +122,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -700,7 +701,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -793,7 +794,7 @@
     "2":"Available behind the `layout.css.nesting.enabled` flag",
     "3":"Does not allow nesting of type (element) selectors without starting with a symbol, like the `&` nesting selector. [Chromium issue](https://bugs.chromium.org/p/chromium/issues/detail?id=1427259)"
   },
-  "usage_perc_y":93.39,
+  "usage_perc_y":93.24,
   "usage_perc_a":1.35,
   "ucprefix":false,
   "parent":"",

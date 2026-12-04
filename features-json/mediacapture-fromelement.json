@@ -119,7 +119,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -697,7 +698,7 @@
       "26.3":"n",
       "26.4":"n",
       "26.5":"n",
-      "26.6":"n",
+      "26.6-26.7":"n",
       "27.0":"n",
       "27.1":"n",
       "27.2":"n"
@@ -789,8 +790,8 @@
     "1":"Does not support capture from `<video>`/`<audio>`",
     "2":"Capture from `<video>`/`<audio>` can be enabled via the Experimental Web Platform Features flag."
   },
-  "usage_perc_y":78.73,
-  "usage_perc_a":5.43,
+  "usage_perc_y":78.87,
+  "usage_perc_a":5.23,
   "ucprefix":false,
   "parent":"stream",
   "keywords":"canvas,mediastream,capturestream,canvas.capturestream",

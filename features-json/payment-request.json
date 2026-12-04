@@ -130,7 +130,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -708,7 +709,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -806,8 +807,8 @@
     "7":"Missing support for PaymentResponse.prototype.retry() method",
     "8":"Disabled by default in Nightly. To enable, go to \"about:config\" and set \"dom.payments.request.enabled\" to true, and \"dom.payments.request.supportedRegions\" to \"US,CA\"."
   },
-  "usage_perc_y":94.14,
-  "usage_perc_a":2.24,
+  "usage_perc_y":93.96,
+  "usage_perc_a":2.19,
   "ucprefix":false,
   "parent":"",
   "keywords":"PaymentRequest,Web Payments",

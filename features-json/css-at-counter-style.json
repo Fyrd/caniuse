@@ -118,7 +118,8 @@
       "154":"a #1",
       "155":"a #1",
       "156":"a #1",
-      "157":"a #1"
+      "157":"a #1",
+      "158":"a #1"
     },
     "firefox":{
       "2":"n",
@@ -696,7 +697,7 @@
       "26.3":"a",
       "26.4":"a",
       "26.5":"a",
-      "26.6":"a",
+      "26.6-26.7":"a",
       "27.0":"a",
       "27.1":"a",
       "27.2":"a"
@@ -787,8 +788,8 @@
   "notes_by_num":{
     "1":"Partial support refers to lacking support for image symbols: [Firefox bug](https://bugzilla.mozilla.org/show_bug.cgi?id=1024179), [Chrome bug](https://bugs.chromium.org/p/chromium/issues/detail?id=1176323)"
   },
-  "usage_perc_y":0.58,
-  "usage_perc_a":95.79,
+  "usage_perc_y":0.59,
+  "usage_perc_a":95.56,
   "ucprefix":false,
   "parent":"",
   "keywords":"css @counter-style, list-style",

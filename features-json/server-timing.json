@@ -120,7 +120,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -698,7 +699,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -791,8 +792,8 @@
     "2":"Chrome v64: The current API is behind the [Experimental Web Platform features](chrome://flags/#enable-experimental-web-platform-features) flag.",
     "3":"Safari v12.1+: Supports the Server Timing reporting in the Web Inspector Network tab, but not the JavaScript API"
   },
-  "usage_perc_y":94.97,
-  "usage_perc_a":0.12,
+  "usage_perc_y":94.81,
+  "usage_perc_a":0.11,
   "ucprefix":false,
   "parent":"",
   "keywords":"performance,performance.timing,resource,performancenavigation,PerformanceServerTiming",

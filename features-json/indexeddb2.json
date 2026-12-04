@@ -114,7 +114,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -692,7 +693,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -784,8 +785,8 @@
     "1":"Missing: IDBKeyRange includes(), renaming stores/indexes, binary keys, IDBObjectStore getKey(), IDBCursor continuePrimaryKey()",
     "2":"Missing: Renaming stores/indexes, binary keys, IDBObjectStore getKey(), IDBCursor continuePrimaryKey()"
   },
-  "usage_perc_y":97.38,
-  "usage_perc_a":0.01,
+  "usage_perc_y":97.15,
+  "usage_perc_a":0,
   "ucprefix":false,
   "parent":"",
   "keywords":"indexdb,indexeddb,idb",

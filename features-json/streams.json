@@ -118,7 +118,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -696,7 +697,7 @@
       "26.3":"a #4",
       "26.4":"a #4",
       "26.5":"a #4",
-      "26.6":"a #4",
+      "26.6-26.7":"a #4",
       "27.0":"a #4",
       "27.1":"a #4",
       "27.2":"a #4"
@@ -792,8 +793,8 @@
     "5":"No support for `WritableStream`.",
     "6":"No support for the `pipeTo` or `pipeThrough` methods"
   },
-  "usage_perc_y":81.1,
-  "usage_perc_a":16.28,
+  "usage_perc_y":81.14,
+  "usage_perc_a":16.01,
   "ucprefix":false,
   "parent":"",
   "keywords":"streams,writablestream,readablestream",

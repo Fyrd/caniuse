@@ -117,7 +117,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"u",
@@ -695,7 +696,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -791,7 +792,7 @@
     "5":"Doesn't fire an `input` event when (un)checking a checkbox or radio button. See [MS Edge bug](https://web.archive.org/web/20160328154136/https://connect.microsoft.com/IE/feedback/details/1883692/edge-input-of-type-radio-or-type-checkbox-doesnt-fire-input-events).",
     "6":"Doesn't fire an `input` event when changing the selected file(s) of an `<input type=\"file\">`. See [WebKit bug #149398](https://bugs.webkit.org/show_bug.cgi?id=149398) and [WebKit bug #204292](https://bugs.webkit.org/show_bug.cgi?id=204292)."
   },
-  "usage_perc_y":97.57,
+  "usage_perc_y":97.34,
   "usage_perc_a":0,
   "ucprefix":false,
   "parent":"",

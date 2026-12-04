@@ -122,7 +122,8 @@
       "154":"a #4",
       "155":"a #4",
       "156":"a #4",
-      "157":"a #4"
+      "157":"a #4",
+      "158":"a #4"
     },
     "firefox":{
       "2":"n",
@@ -700,7 +701,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -798,8 +799,8 @@
     "7":"Supported for devices with hardware support (the range is the same as Edge) on Windows only. Enabled by default in Nightly and can be enabled via the `media.wmf.hevc.enabled` pref in `about:config`. 10-bit or higher colors are not supported.",
     "8":"Supported for devices with hardware support, software fallback in some cases. See [details here on MDN](https://developer.mozilla.org/en-US/docs/Web/Media/Guides/Formats/Video_codecs#hevc_h.265)."
   },
-  "usage_perc_y":18.06,
-  "usage_perc_a":76.69,
+  "usage_perc_y":17.71,
+  "usage_perc_a":76.89,
   "ucprefix":false,
   "parent":"video",
   "keywords":"h265",

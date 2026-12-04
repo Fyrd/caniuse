@@ -110,7 +110,8 @@
       "154":"a #1",
       "155":"a #1",
       "156":"a #1",
-      "157":"a #1"
+      "157":"a #1",
+      "158":"a #1"
     },
     "firefox":{
       "2":"n",
@@ -688,7 +689,7 @@
       "26.3":"n",
       "26.4":"n",
       "26.5":"n",
-      "26.6":"n",
+      "26.6-26.7":"n",
       "27.0":"n",
       "27.1":"n",
       "27.2":"n"
@@ -779,8 +780,8 @@
   "notes_by_num":{
     "1":"`-webkit-user-drag: none` works, but `-webkit-user-drag: element` does not appear to have an effect."
   },
-  "usage_perc_y":2.91,
-  "usage_perc_a":32.1,
+  "usage_perc_y":2.79,
+  "usage_perc_a":31.01,
   "ucprefix":false,
   "parent":"",
   "keywords":"-webkit-user-drag:none,-webkit-user-drag:element,-webkit-user-drag:auto",

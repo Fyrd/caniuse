@@ -127,7 +127,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -705,7 +706,7 @@
       "26.3":"a #4",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -800,8 +801,8 @@
     "4":"Does not support min/max expressions.",
     "5":"For JavaScript-generated img elements, loads src first, even if srcset will also make it load another image (see known issues)"
   },
-  "usage_perc_y":90.88,
-  "usage_perc_a":6.51,
+  "usage_perc_y":90.53,
+  "usage_perc_a":6.63,
   "ucprefix":false,
   "parent":"",
   "keywords":"srcset attribute",

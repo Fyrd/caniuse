@@ -124,7 +124,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -702,7 +703,7 @@
       "26.3":"a #3",
       "26.4":"a #3",
       "26.5":"a #3",
-      "26.6":"a #3",
+      "26.6-26.7":"a #3",
       "27.0":"a #3",
       "27.1":"a #3",
       "27.2":"a #3"
@@ -795,8 +796,8 @@
     "2":"Does not appear to have a way to print web pages",
     "3":"Printing ignores the `size` descriptor and lays the page out in the printable area that the iOS print dialog provides. `margin` cannot remove that area's margins or the footer Safari adds."
   },
-  "usage_perc_y":83.33,
-  "usage_perc_a":12.46,
+  "usage_perc_y":83.27,
+  "usage_perc_a":12.35,
   "ucprefix":false,
   "parent":"",
   "keywords":"",

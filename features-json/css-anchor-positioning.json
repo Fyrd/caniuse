@@ -126,7 +126,8 @@
       "154":"a #5",
       "155":"a #5",
       "156":"a #5",
-      "157":"a #5"
+      "157":"a #5",
+      "158":"a #5"
     },
     "firefox":{
       "2":"n",
@@ -704,7 +705,7 @@
       "26.3":"a #3 #5",
       "26.4":"a #3 #5",
       "26.5":"a #3 #5",
-      "26.6":"a #3 #5",
+      "26.6-26.7":"a #3 #5",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -799,8 +800,8 @@
     "4":"Does not support animating the `anchor()` and `anchor-size()` CSS functions",
     "5":"Does not support `position-visibility: anchor-valid` & `position-visibility: anchor-visible`"
   },
-  "usage_perc_y":2.75,
-  "usage_perc_a":85.2,
+  "usage_perc_y":5.55,
+  "usage_perc_a":82.2,
   "ucprefix":false,
   "parent":"",
   "keywords":"anchor,position,anchor-element,anchor-name,anchor-default,anchor-scroll,position-fallback,position-fallback-bounds",

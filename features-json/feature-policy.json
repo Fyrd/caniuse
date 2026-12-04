@@ -132,7 +132,8 @@
       "154":"y #4",
       "155":"y #4",
       "156":"y #4",
-      "157":"y #4"
+      "157":"y #4",
+      "158":"y #4"
     },
     "firefox":{
       "2":"n",
@@ -710,7 +711,7 @@
       "26.3":"a #2 #3",
       "26.4":"a #2 #3",
       "26.5":"a #2 #3",
-      "26.6":"a #2 #3",
+      "26.6-26.7":"a #2 #3",
       "27.0":"a #2 #3",
       "27.1":"a #2 #3",
       "27.2":"a #2 #3"
@@ -804,8 +805,8 @@
     "3":"Safari doesn't support a [list of origins](https://bugs.webkit.org/show_bug.cgi?id=189901) or a [wildcard](https://bugs.webkit.org/show_bug.cgi?id=187816).",
     "4":"At least partially supports [Permissions Policy](/permissions-policy), the main replacement for this spec."
   },
-  "usage_perc_y":78.63,
-  "usage_perc_a":18.71,
+  "usage_perc_y":78.76,
+  "usage_perc_a":18.36,
   "ucprefix":false,
   "parent":"",
   "keywords":"feature,security,header,allow,attribute,allow attribute,attribute allow,feature-policy,document.featurePolicy,document.policy",

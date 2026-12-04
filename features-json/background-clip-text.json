@@ -118,7 +118,8 @@
       "154":"y #1",
       "155":"y #1",
       "156":"y #1",
-      "157":"y #1"
+      "157":"y #1",
+      "158":"y #1"
     },
     "firefox":{
       "2":"n",
@@ -696,7 +697,7 @@
       "26.3":"y #1",
       "26.4":"y #1",
       "26.5":"y #1",
-      "26.6":"y #1",
+      "26.6-26.7":"y #1",
       "27.0":"y #1",
       "27.1":"y #1",
       "27.2":"y #1"
@@ -788,7 +789,7 @@
     "1":"Doesn't work with a stacking context (e.g. `position: relative`), see [Chromium bug](https://crbug.com/1500148)",
     "2":"Doesn't work with flex/grid container, see [WebKit bug](https://bugs.webkit.org/show_bug.cgi?id=169125)"
   },
-  "usage_perc_y":97.28,
+  "usage_perc_y":97.05,
   "usage_perc_a":0.12,
   "ucprefix":false,
   "parent":"background-img-opts",

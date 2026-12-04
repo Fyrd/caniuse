@@ -116,7 +116,8 @@
       "154":"a #7",
       "155":"a #7",
       "156":"a #7",
-      "157":"a #7"
+      "157":"a #7",
+      "158":"a #7"
     },
     "firefox":{
       "2":"n",
@@ -694,7 +695,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -791,8 +792,8 @@
     "6":"Supports `cut` & `copy` events without a focused editable field, but not `paste` (presumably for security reasons)",
     "7":"Supports `cut` & `copy` events without a focused editable field, but does not fire `paste` with `document.execCommand('paste')`  "
   },
-  "usage_perc_y":16.12,
-  "usage_perc_a":81.45,
+  "usage_perc_y":15.83,
+  "usage_perc_a":81.51,
   "ucprefix":false,
   "parent":"",
   "keywords":"cut,copy,paste,clipboarddata,clipboardevent",

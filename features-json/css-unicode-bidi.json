@@ -110,7 +110,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"a #1",
@@ -688,7 +689,7 @@
       "26.3":"a x #3",
       "26.4":"a x #3",
       "26.5":"a x #3",
-      "26.6":"a x #3",
+      "26.6-26.7":"a x #3",
       "27.0":"a x #3",
       "27.1":"a x #3",
       "27.2":"a x #3"
@@ -781,8 +782,8 @@
     "2":"isolate keyword could be used together with bidi-override instead of isolate-override value support",
     "3":"Only normal, embed, bidi-override and isolate values support"
   },
-  "usage_perc_y":80.33,
-  "usage_perc_a":17.24,
+  "usage_perc_y":80.65,
+  "usage_perc_a":16.69,
   "ucprefix":false,
   "parent":"",
   "keywords":"css,writing,direction,i18n,vertical,ltr,rtl",

@@ -110,7 +110,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"y",
@@ -688,7 +689,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -779,8 +780,8 @@
   "notes_by_num":{
     "1":"`event.which` number for keys does not always match expected value (difference may be dependent on hardware vs. on-screen keyboard?). "
   },
-  "usage_perc_y":51.23,
-  "usage_perc_a":46.34,
+  "usage_perc_y":49.8,
+  "usage_perc_a":47.54,
   "ucprefix":false,
   "parent":"",
   "keywords":"keyboard,event,which",

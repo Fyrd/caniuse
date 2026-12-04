@@ -136,7 +136,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -714,7 +715,7 @@
       "26.3":"a #5",
       "26.4":"a #5",
       "26.5":"a #5",
-      "26.6":"a #5",
+      "26.6-26.7":"a #5",
       "27.0":"a #5",
       "27.1":"a #5",
       "27.2":"a #5"
@@ -809,8 +810,8 @@
     "4":"Unprefixed support is available behind the `full-screen-api.unprefix.enabled` flag",
     "5":"Partial support refers to supporting only iPad, not iPhone. Shows an overlay button which can not be disabled."
   },
-  "usage_perc_y":83.99,
-  "usage_perc_a":13.54,
+  "usage_perc_y":83.93,
+  "usage_perc_a":13.36,
   "ucprefix":false,
   "parent":"",
   "keywords":"full-screen,requestFullScreen,exitFullScreen",

@@ -134,7 +134,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -712,7 +713,7 @@
       "26.3":"y #7",
       "26.4":"y #7",
       "26.5":"y #7",
-      "26.6":"y #7",
+      "26.6-26.7":"y #7",
       "27.0":"y #7",
       "27.1":"y #7",
       "27.2":"y #7"
@@ -809,8 +810,8 @@
     "6":"Partial support refers to not supporting the `week` and `month` input type.",
     "7":"Does not support the `min`, `max` or `step` attributes on date inputs."
   },
-  "usage_perc_y":91.04,
-  "usage_perc_a":6.33,
+  "usage_perc_y":91.06,
+  "usage_perc_a":6.08,
   "ucprefix":false,
   "parent":"",
   "keywords":"datepicker,timepicker,inputdate,input type=\"date\",input type=\"time\",input date,datetime-local",

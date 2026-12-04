@@ -110,7 +110,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -688,7 +689,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -779,8 +780,8 @@
   "notes_by_num":{
     "1":"Only supports `KeyboardEvent.keyLocation` from an older draft of the DOM Level 3 Events spec instead."
   },
-  "usage_perc_y":97.56,
-  "usage_perc_a":0,
+  "usage_perc_y":97.33,
+  "usage_perc_a":0.01,
   "ucprefix":false,
   "parent":"",
   "keywords":"keyboard,event,key,location,keyLocation,numpad",

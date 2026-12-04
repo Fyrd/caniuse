@@ -139,7 +139,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -717,7 +718,7 @@
       "26.3":"a #1 #2",
       "26.4":"a #1 #2",
       "26.5":"a #1 #2",
-      "26.6":"a #1 #2",
+      "26.6-26.7":"a #1 #2",
       "27.0":"a #1 #2",
       "27.1":"a #1 #2",
       "27.2":"a #1 #2"
@@ -811,8 +812,8 @@
     "3":"Firefox doesn't support [autocomplete content via datalist](https://codepen.io/graste/pen/bNoVKW) elements.",
     "4":"Does not include increment/decrement buttons, but does support increment/decrement via arrow up & down keys."
   },
-  "usage_perc_y":36.52,
-  "usage_perc_a":61.05,
+  "usage_perc_y":35.3,
+  "usage_perc_a":62.04,
   "ucprefix":false,
   "parent":"",
   "keywords":"spinner,input type=\"number\"",

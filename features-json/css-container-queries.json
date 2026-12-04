@@ -134,7 +134,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -712,7 +713,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -805,8 +806,8 @@
     "2":"The initial Chrome prototype used an earlier draft syntax based on the `contain` property",
     "3":"Combining size container queries and table layout inside a multicolumn layout doesn't work"
   },
-  "usage_perc_y":95.96,
-  "usage_perc_a":0.07,
+  "usage_perc_y":95.76,
+  "usage_perc_a":0.08,
   "ucprefix":false,
   "parent":"",
   "keywords":"container query,@container,container-name,container-type",

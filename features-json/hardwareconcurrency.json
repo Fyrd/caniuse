@@ -122,7 +122,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -700,7 +701,7 @@
       "26.3":"y #2",
       "26.4":"y #2",
       "26.5":"y #2",
-      "26.6":"y #2",
+      "26.6-26.7":"y #2",
       "27.0":"y #2",
       "27.1":"y #2",
       "27.2":"y #2"
@@ -792,7 +793,7 @@
     "1":"WebKit browsers clamp the maximum value returned to 2 on iOS devices and 8 on all others. Disabled in Safari behind the ENABLE_NAVIGATOR_HWCONCURRENCY build option.",
     "2":"Safari clamps this property to 4 or 8 cores, to prevent device fingerprinting."
   },
-  "usage_perc_y":97.3,
+  "usage_perc_y":97.07,
   "usage_perc_a":0,
   "ucprefix":false,
   "parent":"",

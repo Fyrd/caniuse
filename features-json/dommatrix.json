@@ -122,7 +122,8 @@
       "154":"a #4",
       "155":"a #4",
       "156":"a #4",
-      "157":"a #4"
+      "157":"a #4",
+      "158":"a #4"
     },
     "firefox":{
       "2":"n",
@@ -700,7 +701,7 @@
       "26.3":"a #4",
       "26.4":"a #4",
       "26.5":"a #4",
-      "26.6":"a #4",
+      "26.6-26.7":"a #4",
       "27.0":"a #4",
       "27.1":"a #4",
       "27.2":"a #4"
@@ -796,7 +797,7 @@
     "5":"Does not support `fromMatrix()`, `fromFloat32Array()`, `fromFloat64Array()`, and `toJSON()` methods"
   },
   "usage_perc_y":0,
-  "usage_perc_a":97.57,
+  "usage_perc_a":97.33,
   "ucprefix":false,
   "parent":"",
   "keywords":"matrix,WebKitCSSMatrix,MSCSSMatrix,CSSMatrix,DOMMatrix,DOMMatrixReadOnly",

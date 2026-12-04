@@ -112,7 +112,8 @@
       "154":"y #4",
       "155":"y #4",
       "156":"y #4",
-      "157":"y #4"
+      "157":"y #4",
+      "158":"y #4"
     },
     "firefox":{
       "2":"n",
@@ -690,7 +691,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -785,8 +786,8 @@
     "4":"Chrome does not yet unprefix `stretch` (aka `fill`/`fill-available`), because the [CSSWG](https://lists.w3.org/Archives/Public/www-style/2015Aug/0127.html) is not ready for that yet. See [Chromium bug](https://bugs.chromium.org/p/chromium/issues/detail?id=611857).",
     "5":"While still being affected by note 1, it is only for `-moz-fit-content` and `-moz-available`."
   },
-  "usage_perc_y":94.53,
-  "usage_perc_a":2.87,
+  "usage_perc_y":94.38,
+  "usage_perc_a":2.78,
   "ucprefix":false,
   "parent":"",
   "keywords":"fill,fill-available,max-content,min-content,fit-content,contain-floats,intrinsic,extrinsic,sizing",

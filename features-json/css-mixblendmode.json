@@ -119,7 +119,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -697,7 +698,7 @@
       "26.3":"a #2",
       "26.4":"a #2",
       "26.5":"a #2",
-      "26.6":"a #2",
+      "26.6-26.7":"a #2",
       "27.0":"a #2",
       "27.1":"a #2",
       "27.2":"a #2"
@@ -789,8 +790,8 @@
     "1":"Enabled in Chrome through the \"experimental Web Platform features\" flag in chrome://flags",
     "2":"Partial in Safari refers to not supporting the `hue`, `saturation`, `color`, and `luminosity` blend modes."
   },
-  "usage_perc_y":81.26,
-  "usage_perc_a":16.14,
+  "usage_perc_y":81.32,
+  "usage_perc_a":15.84,
   "ucprefix":false,
   "parent":"",
   "keywords":"mix-blend-mode,css blend modes,css blending modes",

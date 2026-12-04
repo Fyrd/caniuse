@@ -126,7 +126,8 @@
       "154":"y",
       "155":"y",
       "156":"y",
-      "157":"y"
+      "157":"y",
+      "158":"y"
     },
     "firefox":{
       "2":"n",
@@ -704,7 +705,7 @@
       "26.3":"y",
       "26.4":"y",
       "26.5":"y",
-      "26.6":"y",
+      "26.6-26.7":"y",
       "27.0":"y",
       "27.1":"y",
       "27.2":"y"
@@ -796,8 +797,8 @@
     "1":"Only supported on Android & Mac platforms (and only the \"auto\" value) for now. [See commit](https://crrev.com/ed7e106e0e48b3afb160a5bdbb37649e307d2b05) & related [bug](https://bugs.chromium.org/p/chromium/issues/detail?id=652964).",
     "2":"Only supported on Android & Mac platforms"
   },
-  "usage_perc_y":97.51,
-  "usage_perc_a":0.05,
+  "usage_perc_y":97.28,
+  "usage_perc_a":0.06,
   "ucprefix":false,
   "parent":"",
   "keywords":"hyphen,shy",
