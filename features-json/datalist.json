@@ -812,7 +812,7 @@
       "3.0-3.1":"n"
     }
   },
-  "notes":"While most commonly used on text fields, datalists can also be used on other input types. IE11 supports the element on `range` fields. Chrome and Opera also support datalists to suggest given values on `range`, `color` and date/time fields. ",
+  "notes":"While most commonly used on text fields, datalists can also be used on other input types. IE11 supports the element on `range` fields. Chrome and Opera also support datalists to suggest given values on `range`, `color` and date/time fields. In desktop Safari, range inputs with `appearance: none` do not draw datalist tick marks. Making the datalist visible with CSS also does not display labels supplied only by the `label` attribute of an option. See [WebKit bug 252038](https://bugs.webkit.org/show_bug.cgi?id=252038).",
   "notes_by_num":{
     "1":"Partial support refers to [a bug](https://bugs.chromium.org/p/chromium/issues/detail?id=773041) where long lists of items are unscrollable resulting in unselectable options.",
     "2":"Partial support in IE refers to [significantly buggy behavior](https://web.archive.org/web/20170121011936/http://playground.onereason.eu/2013/04/ie10s-lousy-support-for-datalists/) (IE11+ does send the input and change events upon selection). ",
