@@ -27,7 +27,7 @@
   ],
   "bugs":[
     {
-      "description":"Firefox 1-64 does not support the properties `break-after`, `break-before`, and `break-inside`. Firefox 65-91 supports these properties, but does not support the values `avoid` (in the column context), `avoid-column`, and `avoid-page`, nor the value `column` for the properties `break-after` and `break-before`. Firefox 92+ supports these properties but does not support the value `avoid` (in the column context), nor the values `avoid-column`, `avoid-page`, and `column` for the properties `break-before` and `break-after`. See [the bug](https://bugzilla.mozilla.org/show_bug.cgi?id=775628)."
+      "description":"Firefox 1-64 does not support the properties `break-after`, `break-before`, and `break-inside`. Firefox 65-91 supports these properties, but does not support the values `avoid` (in the column context), `avoid-column`, and `avoid-page`, nor the value `column` for the properties `break-after` and `break-before`. Firefox supports `avoid` and `avoid-column` for `break-inside`. In multi-column layouts, `break-before` and `break-after` do not fully support `avoid`, `avoid-column`, `avoid-page`, or `column`. See [bug 775617](https://bugzilla.mozilla.org/show_bug.cgi?id=775617) and [bug 1840944](https://bugzilla.mozilla.org/show_bug.cgi?id=1840944)."
     },
     {
       "description":"In Firefox, the property `column-span` (or `-moz-column-span`) does not yet work. See [the bug](https://bugzilla.mozilla.org/show_bug.cgi?id=616436)."
