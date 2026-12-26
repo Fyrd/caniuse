@@ -322,10 +322,10 @@
       "159":"a #4",
       "160":"a #4",
       "161":"a #4",
-      "162":"a #4",
-      "163":"a #4",
-      "164":"a #4",
-      "165":"a #4"
+      "162":"a #6",
+      "163":"a #6",
+      "164":"a #6",
+      "165":"a #6"
     },
     "chrome":{
       "4":"a x #1 #2",
@@ -482,10 +482,10 @@
       "156":"a #3",
       "157":"a #3",
       "158":"a #3",
-      "159":"a #3",
-      "160":"a #3",
-      "161":"a #3",
-      "162":"a #3"
+      "159":"a #5",
+      "160":"a #5",
+      "161":"a #5",
+      "162":"a #5"
     },
     "safari":{
       "3.1":"a x #1 #2",
@@ -833,7 +833,9 @@
     "1":"Does not support the properties `break-after`, `break-before`, and `break-inside`. WebKit- and Blink-based browsers have equivalent support with the non-standard `-webkit-column-break-*` properties, but only for the values `auto` and `always`. Firefox does not support the `break-*` properties but supports the now-obsolete `page-break-*` properties in the paging (printing) context.",
     "2":"Does not support the `column-fill` property.",
     "3":"Does not support the values `avoid` (in the column context), `avoid-column`, and `avoid-page` for the properties `break-after`, `break-before`, and `break-inside`; does not support the value `column` for the properties `break-after` and `break-before`.",
-    "4":"Does not support the values `avoid` (in the column context) for the properties `break-after`, `break-before`, and `break-inside`; does not support the values `avoid-column`, `avoid-page`, and `column` for the properties `break-before` and `break-after`."
+    "4":"Does not support the values `avoid` (in the column context) for the properties `break-after`, `break-before`, and `break-inside`; does not support the values `avoid-column`, `avoid-page`, and `column` for the properties `break-before` and `break-after`.",
+    "5":"Does not support the value `avoid-page` for `break-after`, `break-before`, and `break-inside`.",
+    "6":"Does not support the value `avoid` (in the column context) for `break-after` and `break-before`; does not support `avoid-column`, `avoid-page`, and `column` for `break-before` and `break-after`."
   },
   "usage_perc_y":16.21,
   "usage_perc_a":81.33,
